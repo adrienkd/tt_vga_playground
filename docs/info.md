@@ -13,7 +13,7 @@ This is a test to know the process, I just used the VGA playground provided.
 
 ## How to test
 
-This is a test to know the process, I just used the VGA playground provided.
+This is a test to know the process, so basically the screen is going crazy by itself.
 
 ## External hardware
 
