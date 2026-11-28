@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This is a test to know the process, I just used the VGA playground provided.
 
 ## How to test
 
-Explain how to use your project
+This is a test to know the process, I just used the VGA playground provided.
 
 ## External hardware
 
